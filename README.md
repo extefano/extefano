@@ -37,7 +37,7 @@ Trabajo en la intersección entre **Frontend moderno (Next.js 15/16 + TypeScript
 ### 📂 Proyectos Insignia (2025–2026)
 
 - **[Muunar (Vaquera)](https://github.com/extefano/Ideathon-neatech)** — Trazabilidad EUDR & liquidaciones **Escrow USDC** en Next.js 16 + Supabase RLS (Stellar Soroban & migración a [Hedera](https://github.com/extefano/Ideathon-neatech-hedera)).
-- **Paciscore** *(Repo privado · [Live](https://mioficio-tau.vercel.app))* — Marketplace full-stack en Next.js 16 + Prisma 7 + Capacitor APK con `CLAUDE.md` canónico y **8 quality gates** en <60s.
+- **Paciscore** *(Repo privado · [Live](https://paciscor.vercel.app))* — Marketplace full-stack en Next.js 16 + Prisma 7 + Capacitor APK con `CLAUDE.md` canónico y **8 quality gates** en <60s.
 - **[Olist Data & Cloud Platform (Bootcamp Devlights 5.0)](https://github.com/extefano/tpi-bootcamp-devlight-5.0)** — Pipeline end-to-end en AWS (`EventBridge → Lambda Python 3.14 → S3 Medallion → SSM/OIDC → EC2 Docker PostgreSQL 16 DW → Metabase + Amazon Bedrock Nova 2 Lite`).
 - **Valet (Telav)** *(Repo privado · [Live](https://telav.vercel.app))* — Plataforma de estacionamientos y tarifas dinámicas en Next.js 15 + TypeScript + Radix UI + Zod + Supabase.
 - **[AnalyXer](https://github.com/extefano/AnalyXer)** — Revisión automatizada de Pull Requests en Docker sandbox orquestando **Claude Code Headless (`-p --output-format json`)**.
