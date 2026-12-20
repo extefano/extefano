@@ -17,7 +17,7 @@ Explorá mis **17 proyectos curados**, probá simuladores en vivo (AWS Medallion
 
 ### 🚀 Sobre mí
 
-Soy estudiante de **Ingeniería en Sistemas de Información (UTN — FRRe)**, **Pasante de Infraestructura y DataCenter en Ecom Chaco S.A.** y **Becario de Investigación UTN-BAR (G.I.E.S.I.N.)** en IA Agéntica y servidores **MCP**.
+Soy **Personal de Sistemas en la Dirección General de Catastro y Cartografía de la Provincia de Corrientes** (PostgreSQL/PostGIS, SIG/QGIS, desarrollo interno e infraestructura), estudiante de **Ingeniería en Sistemas de Información (UTN — FRRe)**, **Becario de Investigación UTN-BAR (G.I.E.S.I.N.)** en IA Agéntica/MCP y ex-pasante de Infraestructura y DataCenter en **Ecom Chaco S.A.** (2025–2026).
 
 Trabajo en la intersección entre **Frontend moderno (Next.js 15/16 + TypeScript estricto + Claude Code / SDD)** y **arquitectura Cloud / Infraestructura (AWS, Docker, PostgreSQL, redes empresariales)**, priorizando código limpio, patrones verificables y quality gates automatizados.
 
