@@ -1,60 +1,56 @@
 # ¡Hola! Soy Estéfano Zappa 👋
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=extefano&label=Perfil%20Visto&color=0e75b6&style=flat" alt="extefano" />
+  <img src="https://komarev.com/ghpvc/?username=extefano&label=Perfil%20Visto&color=10b981&style=flat" alt="extefano" />
 </p>
+
+### 🌐 Portafolio Interactivo & Live Lab
+
+Explorá mis **17 proyectos curados**, probá simuladores en vivo (AWS Medallion, Claude Code PR Review, Telemetría UPS, MCP Inspector) y descargá mi CV adaptado al rol:
+
+- **Portafolio completo:** [estefano-portfolio-139698052913.us-west2.run.app](https://estefano-portfolio-139698052913.us-west2.run.app)
+- **Enfoque Fintech & Frontend (Next.js / TS / Claude Code):** [Ver vista Fintech](https://estefano-portfolio-139698052913.us-west2.run.app/?focus=fintech)
+- **Enfoque Cloud & AWS / Infraestructura:** [Ver vista Cloud](https://estefano-portfolio-139698052913.us-west2.run.app/?focus=cloud)
+- **Código del Portafolio (Next.js + TS + `CLAUDE.md` + `amplify.yml`):** [extefano/portfolio](https://github.com/extefano/portfolio)
+
+---
 
 ### 🚀 Sobre mí
 
-Soy un apasionado de la tecnología, actualmente cursando la carrera de **Ingeniería en Sistemas de Información en la UTN**. Mi enfoque principal está en la intersección entre la **infraestructura de redes** y el **desarrollo de software**.
+Soy estudiante de **Ingeniería en Sistemas de Información (UTN — FRRe)**, **Pasante de Infraestructura y DataCenter en Ecom Chaco S.A.** y **Becario de Investigación UTN-BAR (G.I.E.S.I.N.)** en IA Agéntica y servidores **MCP**.
 
-Actualmente me desempeño en el área técnica de **Ecom Chaco**, donde gestiono dispositivos de red y optimizo procesos mediante automatización. Soy una persona inquieta, siempre buscando aprender nuevas tecnologías y aplicarlas en proyectos del mundo real.
+Trabajo en la intersección entre **Frontend moderno (Next.js 15/16 + TypeScript estricto + Claude Code / SDD)** y **arquitectura Cloud / Infraestructura (AWS, Docker, PostgreSQL, redes empresariales)**, priorizando código limpio, patrones verificables y quality gates automatizados.
 
-- 📍 Resido en: **Argentina**.
----
-
-### 🛠️ Tecnologías y Herramientas
-
-#### **Networking & SysAdmin**
-<p align="left">
-  <img src="https://img.shields.io/badge/MikroTik-EE4135?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik" />
-  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="FortiGate" />
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GNS3-364147?style=for-the-badge&logo=gns3&logoColor=white" alt="GNS3" />
-</p>
-
-#### **Desarrollo & Gestión**
-<p align="left">
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-</p>
+- 📍 Corrientes / Resistencia, Argentina (**UTC-3** · alineado a horario US Eastern)
+- 🌍 Español (nativo) · Inglés (**B2**)
 
 ---
 
-### 📂 Proyectos Destacados
+### 🛠️ Stack Principal
 
-* **Gaston Automotores:** Desarrollo integral de plataforma web para concesionaria de usados, enfocada en UI/UX y gestión de inventario.
-* **Net-Scanner & Firmware Repo:** Scripts en PowerShell y Nmap para el inventariado dinámico de dispositivos (Dahua, Hikvision, etc.) y centralización de actualizaciones.
-* **Gestión Académica:** Automatización de correlatividades universitarias mediante Google Sheets avanzado.
+- **Frontend & AI-Native Engineering:** Next.js 15/16 (App Router), React 19, TypeScript (Strict / Zero `any`), Radix UI, Zod, Vitest, Playwright, **Claude Code**, `CLAUDE.md` / `AGENTS.md`, SDD, TDD, MCP Servers.
+- **Cloud, Data & DevOps:** AWS (Lambda, S3 Medallion, EventBridge, EC2, SSM, OIDC CI/CD, CloudWatch, SNS, Amazon Bedrock), Google Cloud Run, Docker, PostgreSQL, Supabase (RLS), Prisma, GitHub Actions, Caddy HTTPS.
+- **Infraestructura & Networking:** Fortinet FortiGate, MikroTik, VMware, Kubernetes, Python, PowerShell, Bash.
 
 ---
 
-### 📈 Mis Estadísticas de GitHub
+### 📂 Proyectos Insignia (2025–2026)
 
-<p align="center">
-  <img src="https://github-readme-stats-one.vercel.app/api?username=extefano&show_icons=true&theme=tokyonight" alt="Estadísticas" />
-</p>
+- **[Muunar (Vaquera)](https://github.com/extefano/Ideathon-neatech)** — Trazabilidad EUDR & liquidaciones **Escrow USDC** en Next.js 16 + Supabase RLS (Stellar Soroban & migración a [Hedera](https://github.com/extefano/Ideathon-neatech-hedera)).
+- **Paciscore** *(Repo privado · [Live](https://mioficio-tau.vercel.app))* — Marketplace full-stack en Next.js 16 + Prisma 7 + Capacitor APK con `CLAUDE.md` canónico y **8 quality gates** en <60s.
+- **[Olist Data & Cloud Platform (Bootcamp Devlights 5.0)](https://github.com/extefano/tpi-bootcamp-devlight-5.0)** — Pipeline end-to-end en AWS (`EventBridge → Lambda Python 3.14 → S3 Medallion → SSM/OIDC → EC2 Docker PostgreSQL 16 DW → Metabase + Amazon Bedrock Nova 2 Lite`).
+- **Valet (Telav)** *(Repo privado · [Live](https://telav.vercel.app))* — Plataforma de estacionamientos y tarifas dinámicas en Next.js 15 + TypeScript + Radix UI + Zod + Supabase.
+- **[AnalyXer](https://github.com/extefano/AnalyXer)** — Revisión automatizada de Pull Requests en Docker sandbox orquestando **Claude Code Headless (`-p --output-format json`)**.
+- **[MCP-Infostat](https://github.com/extefano/MCP-Infostat) & [MCP-Jamovi](https://github.com/extefano/MCP-Jamovi)** — Servidores Model Context Protocol en Python/Docker para análisis estadístico científico en UTN.
+- **Gaston Automotores** *(Demo real integrada en el [Portafolio](https://estefano-portfolio-139698052913.us-west2.run.app/demos/gaston-automotores/))* — Concesionaria multi-moneda (ARS/USD) en React + TypeScript con calculadora de cuotas.
+
 ---
 
 ### 🤝 Conectemos
 
-¿Tienes algún proyecto en mente o simplemente quieres hablar de redes y sistemas? ¡Escríbeme!
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/estefanozappa/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/extefano)
+[![Email](https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zappaestefano1@gmail.com)
 
 ---
 *"El éxito no se logra solo con cualidades especiales. Es sobre todo un trabajo de constancia, de método y de organización."*
