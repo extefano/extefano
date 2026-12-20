@@ -1,15 +1,16 @@
-# ¡Hola! Soy Estéfano Zappa 👋
+# ¡Hola! Soy Estéfano Zappa
 
 <p align="center">
-  <a href="https://estefano-zappa.cloud.run"><img src="https://img.shields.io/badge/Portafolio%203D%20Live-estefano--zappa.cloud.run-0071e3?style=for-the-badge" alt="Portafolio Live" /></a>
-  <a href="https://estefano-zappa.cloud.run/demos/olist-aws/"><img src="https://img.shields.io/badge/Arquitectura%20AWS-Olist%20Explorer-f59e0b?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Olist AWS Explorer" /></a>
-  <a href="https://estefano-zappa.cloud.run/cv/"><img src="https://img.shields.io/badge/CV%20Din%C3%A1mico-A4%20Imprimible-111827?style=for-the-badge" alt="CV Dinámico" /></a>
-  <img src="https://komarev.com/ghpvc/?username=extefano&label=Perfil%20Visto&color=0071e3&style=for-the-badge" alt="Visitas al perfil" />
+  <a href="https://estefano-zappa.cloud.run"><img src="https://img.shields.io/badge/Portafolio%20Live-estefano--zappa.cloud.run-0071e3?style=for-the-badge" alt="Portafolio Live" /></a>
+  <a href="https://estefano-zappa.cloud.run/demos/olist-aws/"><img src="https://img.shields.io/badge/AWS%20Architecture-Olist%20Explorer-f59e0b?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Olist AWS Explorer" /></a>
+  <a href="https://estefano-zappa.cloud.run/Estefano-Zappa-CV.pdf"><img src="https://img.shields.io/badge/CV%20PDF-ATS%20Ready-111827?style=for-the-badge" alt="CV PDF" /></a>
 </p>
 
-### 🌐 Portafolio Interactivo 3D & Live Lab
+> **English summary:** Senior Systems Engineering student (UTN-FRRe) & Systems Specialist at Catastro Corrientes (PostgreSQL/PostGIS, Linux/Windows servers, networks). Hands-on AWS Cloud (Lambda, S3 Medallion, OIDC+SSM, EC2 Docker, Bedrock), Next.js/TypeScript, Python MCP servers, and GitHub Actions CI/CD. B2 English · UTC-3 (US Eastern overlap).
 
-Explorá mis **17 proyectos curados** dentro de estaciones de trabajo 3D interactivas con zoom a pantalla completa, **aplicaciones web reales desplegadas**, **diagramas animados de flujo backend/CLI** (camino feliz vs. fallas críticas) y CV dinámico adaptado a cada rol:
+### 🌐 Portafolio Interactivo & Casos Verificables
+
+Explorá mis **5 casos principales de ingeniería** + laboratorio de demos con diagramas animados de arquitectura backend/CLI y CV PDF descargable:
 
 - **Portafolio completo:** [estefano-zappa.cloud.run](https://estefano-zappa.cloud.run)
 - **Enfoque Fintech & Frontend (Next.js / TS / Claude Code):** [Ver vista Fintech](https://estefano-zappa.cloud.run/?focus=fintech)
