@@ -8,9 +8,9 @@
 
 Explorá mis **17 proyectos curados**, probá simuladores en vivo (AWS Medallion, Claude Code PR Review, Telemetría UPS, MCP Inspector) y descargá mi CV adaptado al rol:
 
-- **Portafolio completo:** [estefano-portfolio-139698052913.us-west2.run.app](https://estefano-portfolio-139698052913.us-west2.run.app)
-- **Enfoque Fintech & Frontend (Next.js / TS / Claude Code):** [Ver vista Fintech](https://estefano-portfolio-139698052913.us-west2.run.app/?focus=fintech)
-- **Enfoque Cloud & AWS / Infraestructura:** [Ver vista Cloud](https://estefano-portfolio-139698052913.us-west2.run.app/?focus=cloud)
+- **Portafolio completo:** [estefano-zappa.cloud.run](https://estefano-zappa.cloud.run)
+- **Enfoque Fintech & Frontend (Next.js / TS / Claude Code):** [Ver vista Fintech](https://estefano-zappa.cloud.run/?focus=fintech)
+- **Enfoque Cloud & AWS / Infraestructura:** [Ver vista Cloud](https://estefano-zappa.cloud.run/?focus=cloud)
 - **Código del Portafolio (Next.js + TS + `CLAUDE.md` + `amplify.yml`):** [extefano/portfolio](https://github.com/extefano/portfolio)
 
 ---
@@ -42,7 +42,7 @@ Trabajo en la intersección entre **Frontend moderno (Next.js 15/16 + TypeScript
 - **Valet (Telav)** *(Repo privado · [Live](https://telav.vercel.app))* — Plataforma de estacionamientos y tarifas dinámicas en Next.js 15 + TypeScript + Radix UI + Zod + Supabase.
 - **[AnalyXer](https://github.com/extefano/AnalyXer)** — Revisión automatizada de Pull Requests en Docker sandbox orquestando **Claude Code Headless (`-p --output-format json`)**.
 - **[MCP-Infostat](https://github.com/extefano/MCP-Infostat) & [MCP-Jamovi](https://github.com/extefano/MCP-Jamovi)** — Servidores Model Context Protocol en Python/Docker para análisis estadístico científico en UTN.
-- **Gaston Automotores** *(Demo real integrada en el [Portafolio](https://estefano-portfolio-139698052913.us-west2.run.app/demos/gaston-automotores/))* — Concesionaria multi-moneda (ARS/USD) en React + TypeScript con calculadora de cuotas.
+- **Gaston Automotores** *(Demo real integrada en el [Portafolio](https://estefano-zappa.cloud.run/demos/gaston-automotores/))* — Concesionaria multi-moneda (ARS/USD) en React + TypeScript con calculadora de cuotas.
 
 ---
 
